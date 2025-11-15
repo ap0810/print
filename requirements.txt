@@ -1,0 +1,9 @@
+# Python version requirement: 3.12+
+
+# Development dependencies
+pytest>=8.3.0
+pytest-cov>=6.0.0
+pytest-mock>=3.14.0
+pytest-xdist>=3.6.0
+pytest-benchmark>=5.1.0
+ruff>=0.8.0
