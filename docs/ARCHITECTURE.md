@@ -22,7 +22,7 @@ The "print" character encoding system implements a five-layer pipeline architect
 │  ─────────────────────────────────────────────────────────────  │
 │  Purpose: Bijective character-to-integer mapping                │
 │  Input:   Text string (e.g., "HELLO")                           │
-│  Output:  Integer list (e.g., [17, 14, 21, 21, 24])            │
+│  Output:  Integer list (e.g., [17, 14, 21, 21, 24])             │
 │  Use Case: Foundation for all other layers                      │
 └────────────────────────┬────────────────────────────────────────┘
                          │
@@ -32,7 +32,7 @@ The "print" character encoding system implements a five-layer pipeline architect
 │  ─────────────────────────────────────────────────────────────  │
 │  Purpose: Human-readable debugging format                       │
 │  Input:   Text string or integer list                           │
-│  Output:  Hex codes (e.g., "x11 x0e x15 x15 x18")              │
+│  Output:  Hex codes (e.g., "x11 x0e x15 x15 x18")               │
 │  Use Case: Debugging, logging, manual inspection                │
 └────────────────────────┬────────────────────────────────────────┘
                          │
